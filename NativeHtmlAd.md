@@ -14,6 +14,6 @@ AMoAdNativeUnityPlugin.Load(sid, tag, 100, 100, 140, 120, "{\"border\": \"dotted
 //30秒ことに広告が更新される
 AMoAdNativeUnityPlugin.startRotation(sid, tag, 30*1000);
 
-//広告更新を止めたい場合
+//広告更新を止める
 AMoAdNativeUnityPlugin.stopRotation(sid, tag);
   ```
