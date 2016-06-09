@@ -1,7 +1,7 @@
 ### Android設定例
 1. UnityでAMoAdUnityPluginDemoプロジェクトを開く
 2. UnityでAndroidプロジェックトをExportする。
-3. UnityPluginActivity/libs/に以下のファイルがあることを確認する。
+3. ExportしたAndroidプロジェクトのlibs/に以下のファイルがあることを確認する。
  - AMoAd.jar
  - AMoAdUnityPlugin.jar
 4. AMoAdSdkをダウンロードして解凍する。([AMoAdSDKダウンロード](https://github.com/amoad/amoad-android-sdk/archive/master.zip))
