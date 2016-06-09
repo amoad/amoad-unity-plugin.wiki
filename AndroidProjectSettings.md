@@ -9,4 +9,4 @@
 4. GooglePlayerServiceを設定する。
    ([GooglePlayerService設定方法](https://developers.google.com/android/guides/setup#add_google_play_services_to_your_project))
 
-<img width="640" src="docs/res/ScreenShot04.png">
+<img width="640" src="/Images/AndroidProjectSettings.png">
