@@ -14,4 +14,4 @@
 5. AMoAdSdkをダウンロードして解凍する。([AMoAdSDKダウンロード](https://github.com/amoad/amoad-ios-sdk/archive/master.zip))
 6. AMoAdSdkのModules/images/以下のファイルをiOSプロジェクトに追加する
 
-<img width="640" src="/Images/iOSProjectSettings.png">
+<img width="640" src="../Images/iOSProjectSettings.png">
