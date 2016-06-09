@@ -1,4 +1,4 @@
 ## Project Settings
-- [iOS設定例](iOSSdkInstall)
-- [Android設定例](iOSSdkInstall)
+- [iOS設定例](iOSProjectSettings)
+- [Android設定例](AndroidProjectSettings)
 
