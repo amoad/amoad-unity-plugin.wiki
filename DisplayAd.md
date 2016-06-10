@@ -40,5 +40,5 @@ Gif、Gif+テキスト、HTML構成の広告種類があります。<br>
 amoadView.setBackgroundResource(R.drawable.default_banner);
   ```
 
-Etc
+## Etc
 - **_Google Mediationサーポート_**
