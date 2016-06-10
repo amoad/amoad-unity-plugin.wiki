@@ -5,8 +5,6 @@ Gif、Gif+テキスト、HTML構成の広告種類があります。<br>
 - 画像(Gif)+テキストのサイズ:320x50
 - HTML広告のサイズ:320x50, 320x100
 
-**_Google Mediationサーポート_**
-
 ## Tips
 1. 広告通信結果を確認する。
   ```java
@@ -41,3 +39,6 @@ Gif、Gif+テキスト、HTML構成の広告種類があります。<br>
   ```java
 amoadView.setBackgroundResource(R.drawable.default_banner);
   ```
+
+Etc
+- **_Google Mediationサーポート_**
