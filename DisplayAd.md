@@ -28,13 +28,13 @@ Gif、Gif+テキスト、HTML構成の広告種類があります。<br>
 
 2. 広告のクリックを検知する。
   ```java
-        amoadView.setCallback(new AdCallback2() {
-            @Override
-            public void didClick() {
-                //広告のクリック
-            }
+  amoadView.setCallback(new AdCallback2() {
+      @Override
+      public void didClick() {
+          //広告のクリック
+      }
  ...
-        });
+  });
   ```
 
 3. 広告が取得されるまでに画像を表示する
