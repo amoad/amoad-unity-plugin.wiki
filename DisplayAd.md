@@ -38,6 +38,6 @@ amoadView.setCallback(new AdCallback2() {
   ```
 
 3. 広告が取得されるまでに画像を表示する
-```java
+  ```java
 amoadView.setBackgroundResource(R.drawable.default_banner);
-```
+  ```
