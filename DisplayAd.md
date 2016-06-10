@@ -11,18 +11,18 @@ Gif、Gif+テキスト、HTML構成の広告種類があります。<br>
 1. 広告通信結果を確認する。
   ```java
 amoadView.setCallback(new AdCallback() {
-  @Override
-  public void didFailToReceiveAdWithError() {
-    //広告取得失敗
-  }
-  @Override
-  public void didReceiveEmptyAd() {
-    //配信広告がない
-  }
-  @Override
-  public void didReceiveAd() {
-    //広告取得成功
-  }
+    @Override
+    public void didFailToReceiveAdWithError() {
+        //広告取得失敗
+    }
+    @Override
+    public void didReceiveEmptyAd() {
+        //配信広告がない
+    }
+    @Override
+    public void didReceiveAd() {
+        //広告取得成功
+    }
 });
   ```
 
