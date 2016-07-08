@@ -6,3 +6,7 @@
 ## Project Settings
 - [iOS設定例](iOSProjectSettings)
 - [Android設定例](AndroidProjectSettings)
+
+## Coding guide
+- [Inline](InlineCodingGuide)
+- [Interstitial](InterstitialCodingGuide)
