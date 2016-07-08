@@ -1,7 +1,7 @@
 :toc: macro
 :toc-title: 目次
 
-= DisplayAd Coding Guide
+= ディスプレイ広告 実装ガイド for Unity Plugin
 
 :numbered:
 :sectnums:
