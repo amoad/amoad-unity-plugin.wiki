@@ -8,5 +8,5 @@
 - [Android設定例](AndroidProjectSettings)
 
 ## Coding guide
-- [Inline](InlineCodingGuide)
-- [Interstitial](InterstitialCodingGuide)
+- [ディスプレイ広告](DisplayAdCodingGuide)
+- [インタースティシャル広告](InterstitialAdCodingGuide)
