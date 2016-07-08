@@ -1,6 +1,6 @@
 :toc: macro
 
-= インタースティシャル広告 実装ガイド for Unity Plugin
+== インタースティシャル広告 実装ガイド for Unity Plugin
 
 :numbered:
 :sectnums:
