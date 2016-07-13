@@ -33,5 +33,3 @@ AMoAdUnityPlugin.Register (
             imageName:"banner.gif"
         );
   ```
-## Etc
-- **_Google Mediationサーポート_**
