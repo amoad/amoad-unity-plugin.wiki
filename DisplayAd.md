@@ -6,39 +6,32 @@ Gif、Gif+テキスト、HTML構成の広告種類があります。<br>
 - HTML広告のサイズ:320x50, 320x100
 
 ## Tips
-1. 広告通信結果を確認する。
+1. 広告を画面の下部に表示したい
   ```java
-  amoadView.setCallback(new AdCallback() {
-      @Override
-      public void didFailToReceiveAdWithError() {
-          //広告取得失敗
-      }
-      @Override
-      public void didReceiveEmptyAd() {
-          //配信広告がない
-      }
-      @Override
-      public void didReceiveAd() {
-          //広告取得成功
-      }
-  });
+AMoAdUnityPlugin.Register (
+            sid:sid,
+            bannerSize:AMoAdUnityPlugin.BannerSize.B320x50 /* 320dpi x 50dpi */,
+            hAlign:AMoAdUnityPlugin.HorizontalAlign.Center,
+            vAlign:AMoAdUnityPlugin.VerticalAlign.Bottom,
+            adjustMode:AMoAdUnityPlugin.AdjustMode.Fixed,
+            rotateTrans:AMoAdUnityPlugin.RotateTransition.None,
+            clickTrans:AMoAdUnityPlugin.ClickTransition.None,
+            imageName:"banner.gif"
+        );
   ```
 
-2. 広告のクリックを検知する。
+2. 広告を画面の上部に画面サイズに合わせて表示したい
   ```java
-  amoadView.setCallback(new AdCallback2() {
-      @Override
-      public void didClick() {
-          //広告のクリック
-      }
- ...
-  });
+AMoAdUnityPlugin.Register (
+            sid:sid,
+            bannerSize:AMoAdUnityPlugin.BannerSize.B320x50 /* 320dpi x 50dpi */,
+            hAlign:AMoAdUnityPlugin.HorizontalAlign.Center,
+            vAlign:AMoAdUnityPlugin.VerticalAlign.Top,
+            adjustMode:AMoAdUnityPlugin.AdjustMode.Responsive,
+            rotateTrans:AMoAdUnityPlugin.RotateTransition.None,
+            clickTrans:AMoAdUnityPlugin.ClickTransition.None,
+            imageName:"banner.gif"
+        );
   ```
-
-3. 広告が取得されるまでに画像を表示する
-  ```java
-amoadView.setBackgroundResource(R.drawable.default_banner);
-  ```
-
 ## Etc
 - **_Google Mediationサーポート_**
