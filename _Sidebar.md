@@ -1,12 +1,14 @@
-## Overview
-- [ディスプレイ広告](DisplayAd)
-- [インタースティシャル広告](InterstitialAd)
-- [ネイティブHTML広告](NativeHtmlAd)
+### インストール
+- [インストールガイド](Install)
 
-## Project Settings
-- [iOS設定例](iOSProjectSettings)
-- [Android設定例](AndroidProjectSettings)
+### インライン広告
+- [概要](Inline)
+- [実装ガイド](CodingGuide)
 
-## Coding Guide
-- [ディスプレイ広告](DisplayAdCodingGuide)
-- [インタースティシャル広告](InterstitialAdCodingGuide)
+### インタースティシャル広告
+- [概要](Interstitial)
+- [実装ガイド](InterstitialCodingGuide)
+
+### ネイティブHTML広告
+- [概要](NativeHtml)
+- [実装ガイド](NativeHtmlCodingGuide)
