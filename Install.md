@@ -109,6 +109,6 @@ AMoAdUnityPluginDemo/libs/AMoAdUnityPlugin.jar
 unity-android-resources/res/drawable-mdpi/*.png
     → /Your Project/res/drawable-mdpi/
 
-unity-android-resources/res/drawable-xhdpi/banner.gif
+unity-android-resources/res/drawable-xhdpi/banner.png
     → /Your Project/res/drawable-xhdpi/
 ```
