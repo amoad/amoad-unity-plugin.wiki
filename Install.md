@@ -77,3 +77,24 @@ TargetのLinked Frameworks and Librariesに、＋ボタンで以下のライブ�
 #### 5. リンクオプションの追加
 
 1. TargetのBuild Settingsタブを開き、LinkingカテゴリのOther Linker Flagsに「-ObjC」を設定する
+
+### Android
+#### 1.AndroidプロジェクトをExportする
+#### 2.Google Play Servicesを設定する
+google-play-services_libプロジェクトを参照プロジェクトに追加する
+/Your Project/AndroidManifest.xmlファイルに以下の内容を追加する
+```
+<application..>
+  <meta-data android:name="com.google.android.gms.version"
+    android:value="@integer/google_play_services_version" />
+  ...
+</application>
+```
+#### 3.AMoAdUnityPluginDemoフォルダ以下のファイルを次のとおりコピーする
+```
+AMoAdUnityPluginDemo/libs/AMoAd.jar
+    → /Your Project/libs/
+
+AMoAdUnityPluginDemo/libs/AMoAdUnityPlugin.jar
+    → /Your Project/libs/
+```
