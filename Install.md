@@ -80,8 +80,10 @@ TargetのLinked Frameworks and Librariesに、＋ボタンで以下のライブ�
 
 ### Android
 #### 1.AndroidプロジェクトをExportする
-#### 2.Google Play Servicesを設定する
+#### 2.Google Play Servicesを設定する([参考](https://developers.google.com/android/guides/setup))
+
 google-play-services_libプロジェクトを参照プロジェクトに追加する
+
 /Your Project/AndroidManifest.xmlファイルに以下の内容を追加する
 ```
 <application..>
