@@ -80,6 +80,9 @@ TargetのLinked Frameworks and Librariesに、＋ボタンで以下のライブ�
 
 ### Android
 #### 1.AndroidプロジェクトをExportする
+- AMoAdUnityPluginDemoのプロジェクトが生成されることを確認する
+- unity-android-resourcesのプロジェクトが生成されることを確認する
+
 #### 2.Google Play Servicesを設定する([参考](https://developers.google.com/android/guides/setup))
 
 google-play-services_libプロジェクトを参照プロジェクトに追加する
@@ -99,4 +102,10 @@ AMoAdUnityPluginDemo/libs/AMoAd.jar
 
 AMoAdUnityPluginDemo/libs/AMoAdUnityPlugin.jar
     → /Your Project/libs/
+```
+
+#### 4.unity-android-resourcesフォルダ以下のファイルを次のとおりコピーする
+```
+unity-android-resources/res/drawable-mdpi/*.png
+    → /Your Project/res/drawable-mdpi/
 ```
